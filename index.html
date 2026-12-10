@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple AI Teacher learning page concept built with HTML and CSS.">
+  <title>AI Teacher | Learn at your pace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="AI Teacher home"><span class="brand-mark">A</span> AI Teacher</a>
+    <nav aria-label="Main navigation">
+      <a href="#lesson">Lesson</a>
+      <a href="#how-it-works">How it works</a>
+    </nav>
+    <a class="top-link" href="#lesson">Explore lesson <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="sparkle" aria-hidden="true">✦</span> YOUR LEARNING SPACE</p>
+        <h1 id="hero-title">Big questions.<br><span>Simple answers.</span></h1>
+        <p class="intro">A friendly place to explore new ideas, one clear explanation at a time.</p>
+        <a class="button" href="#lesson">Start with a lesson <span aria-hidden="true">→</span></a>
+        <p class="small-note">A front-end learning page concept</p>
+      </div>
+      <div class="lesson-preview" id="lesson">
+        <div class="card-top"><span class="live-dot"></span> TODAY'S MINI LESSON <span class="lesson-number">01 / 03</span></div>
+        <div class="lesson-icon" aria-hidden="true">{ }</div>
+        <p class="topic-label">PYTHON BASICS</p>
+        <h2>What is a loop?</h2>
+        <p class="lesson-copy">A loop repeats a set of instructions. It helps you do the same task several times without writing the same code again and again.</p>
+        <div class="code-card"><span class="code-muted"># Say hello three times</span><br><span class="code-purple">for</span> number <span class="code-purple">in</span> range(<span class="code-yellow">3</span>):<br>&nbsp;&nbsp;&nbsp;&nbsp;print(<span class="code-green">"Hello!"</span>)</div>
+        <div class="card-footer"><span>About 2 minutes</span><span class="progress"><i></i></span><span>Easy</span></div>
+      </div>
+      <div class="orbit orbit-one" aria-hidden="true"></div>
+      <div class="orbit orbit-two" aria-hidden="true"></div>
+    </section>
+
+    <section class="how" id="how-it-works" aria-labelledby="how-title">
+      <div><p class="eyebrow">A CLEAR WAY TO LEARN</p><h2 id="how-title">One idea at a time</h2></div>
+      <div class="steps">
+        <article><span class="step-no">01</span><h3>Pick a topic</h3><p>Begin with a subject you want to understand.</p></article>
+        <article><span class="step-no">02</span><h3>Read a simple lesson</h3><p>See the idea explained with a small example.</p></article>
+        <article><span class="step-no">03</span><h3>Keep exploring</h3><p>Build your understanding at your own pace.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><span class="brand"><span class="brand-mark">A</span> AI Teacher</span><span>Learning starts with curiosity.</span></footer>
+</body>
+</html>
+
